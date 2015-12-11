@@ -10,7 +10,7 @@ Asynchronous serial transmitter unit for the Icestick board
 * **Parity**: None
 * **Stop bits**: 1
 
-# serial packet sequences
+# Serial packet sequences
 
 # Examples of use
 
