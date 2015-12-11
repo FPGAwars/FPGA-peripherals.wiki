@@ -1,6 +1,6 @@
 # Introduction
 
-Asynchronous serial transmitter unit for the Icestick board
+Asynchronous serial transmitter unit for the **Icestick board**
 
 # Features
 * **Baudrates**: 300, 600, 300, 600, 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
