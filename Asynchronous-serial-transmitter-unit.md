@@ -9,6 +9,8 @@ Asynchronous serial transmitter unit for the Icestick board
 * **Data bits**: 8
 * **Parity**: None
 * **Stop bits**: 1
+* **Description language**: Verilog
+* **Toolchain**: Opensource: Yosys, Arachne-pnr, Icestorm project
 
 # Serial packet sequences
 
