@@ -2,7 +2,9 @@
 
 Asynchronous serial transmitter unit for the Icestick board
 
-# Features
+# Description
+
+## Features
 * **Baudrates**: 300, 600, 300, 600, 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
 * **Clock frequency**: 12Mhz
 * **Start bits**: 1
@@ -10,7 +12,6 @@ Asynchronous serial transmitter unit for the Icestick board
 * **Parity**: None
 * **Stop bits**: 1
 
-# Description
 # Examples of use
 
 # More info
