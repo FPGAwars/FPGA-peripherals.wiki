@@ -12,7 +12,15 @@ Asynchronous serial transmitter unit for the Icestick board
 * **Description language**: Verilog
 * **Toolchain**: Opensource: Yosys, Arachne-pnr, Icestorm project
 
-# Serial packet sequences
+# Serial packages
+
+Serial packages consist of three parts: the start bit, the 8-bit data and the stop bit
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/serial-package-1.png)
+
+Example of the serial transmission of the K character (ASCII 0x4B: Binary: 01001011)
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/serial-package-2.png)
 
 # Examples of use
 
