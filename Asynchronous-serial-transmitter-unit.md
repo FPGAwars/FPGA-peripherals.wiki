@@ -25,6 +25,8 @@ Example of the serial transmission of the K character (ASCII 0x4B: Binary: 01001
 # UART-TX details
 ## Ports
 
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-ports.png)
+
 ## Chronogram
 
 ## Block diagram
