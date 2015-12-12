@@ -44,6 +44,16 @@ The transmitter unit has **4 inputs** and **2 outputs**:
 
 ## Chronogram
 
+The step for transmitting a character are the following:
+
+1. Wait until the **ready** signal is **1**
+2. Place the character in the **data** input
+3. Set the **start** input to **1** (at least for 1 clock cycle)
+
+After that, the unit clears the ready signal and start transmitting the character
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-cronogram.png)
+
 ## Block diagram
 
 ## Controller
