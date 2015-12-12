@@ -23,9 +23,24 @@ Example of the serial transmission of the K character (ASCII 0x4B: Binary: 01001
 ![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/serial-package-2.png)
 
 # UART-TX details
+
+The serial transmitter is encapsulated in the **uart-tx entity**
+
 ## Ports
 
+The transmitter unit has **4 inputs** and **2 outputs**:
+
 ![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-ports.png)
+
+* **Inputs**:
+    * **clk**: System clock (12MHz in the ICEstick board)
+    * **rstn**: Active low. When rstn is 0, the serial unit is reset (synchronous reset)
+    * **start**: Start the transmission. When it is a 1, the character from the input data is captured and the transmission begins
+    * **data**:  8-bit data to transmit
+
+* **Outputs**:
+    * **tx**: Serial output. The data is sent as a serial package. It is connected to the transmission line
+    * **ready**: Transmitter status. When ready is 1, the unit is ready to transmit. A new character can be sent. when it is 0, the unit is busy transmitting the previous character.
 
 ## Chronogram
 
