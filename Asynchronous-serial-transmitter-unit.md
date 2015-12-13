@@ -60,10 +60,14 @@ The implementation of the transmitter is shown in the given block diagram
 
 ![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-block-diagram.png)
 
-It consist of the following parts:
+It consist of the **following parts**:
 
 * **Data register** (8 bits): For storing the data to be sent
-* **Shift register** (10 bits): For storing the serial package and sending its bits one by one. When it is loaded with a new character to transmit (8 bits), the two bits less significant are initialized with the binary value 01 (a start bit and a idle bit). When transmitting, the less significant line is sent to the transmission line and then the register is shift right.  A 1 is introduced in the most significant bit
+* **Shift register** (10 bits): For storing the serial package and sending its bits one by one. When the load signal is 1, it is loaded with a new character to transmit (8 bits). The two bits less significant are initialized with the binary value 01 (a start bit and a idle bit). When transmitting (load = 0), the less significant line is sent to the transmission line and then the register is shift right.  A 1 is introduced in the most significant bit. It is only done when the clk_baud signal is 1. This signals determines the exact time when the next bit should be sent
+* **Baud generator**: It generates a pulse of 1 cycle periodically, according to the baud rate configured
+* **Bit counter**: It counts the bits that have already been transmitted. It only counts when load is 0
+* **controller**: The finite state machine that generates the load and baudgen control signals for controlling the transmitter
+* **D flip-flops**: There are two D flip-flops for registering both signals tx and start
 
 ## Controller
 
