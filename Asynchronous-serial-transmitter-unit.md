@@ -71,6 +71,15 @@ It consist of the **following parts**:
 
 ## Controller
 
+The transmitter controller is a finite state machine with three states:
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-fsm-diagram.png)
+
+* **IDLE**: There is no transmission. The unit is not being used. The ready signal is 1. When the start signal is set to 1, it changes to the START state
+* **START**: The transmission is started. The shift register is loaded with the data to be send (plus the start bit). The baud generator is started. After one clock cycle it automatically moves to the next state
+* **TRANS**: Transmission state. The 10-bits serial packages is sent. When the bit counter is 11, it means that 10 bits have been already transmitted and the state changes to IDLE
+
+
 # Examples of use
 
 # More info
