@@ -63,7 +63,7 @@ The implementation of the transmitter is shown in the given block diagram
 It consist of the following parts:
 
 * **Data register** (8 bits): For storing the data to be sent
-* **Shift register** (10 bits): 
+* **Shift register** (10 bits): For storing the serial package and sending its bits one by one. When it is loaded with a new character to transmit (8 bits), the two bits less significant are initialized with the binary value 01 (a start bit and a idle bit). When transmitting, the less significant line is sent to the transmission line and then the register is shift right.  A 1 is introduced in the most significant bit
 
 ## Controller
 
