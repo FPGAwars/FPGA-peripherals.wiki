@@ -56,6 +56,15 @@ After that, the unit clears the ready signal and start transmitting the characte
 
 ## Block diagram
 
+The implementation of the transmitter is shown in the given block diagram
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-block-diagram.png)
+
+It consist of the following parts:
+
+* **Data register** (8 bits): For storing the data to be sent
+* **Shift register** (10 bits): 
+
 ## Controller
 
 # Examples of use
