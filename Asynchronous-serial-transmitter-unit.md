@@ -175,11 +175,18 @@ For **uploading into the ICEstick** execute:
 
 For testing, launch the **gtkterm** application (or any other serial terminal program) and **deactivate the DTR signal** by pressing F7 (or the _option control signals / toggle DTR_ from the menu bar). The Icestick starts to send the A character, filling the terminal completely.
 
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txchar-terminal.png)
+
+
 ## tx-str.v: Transmitting a string continuously
 
+TODO
+
 # Author
+[Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 
 # License
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
 
 # Credits
 
