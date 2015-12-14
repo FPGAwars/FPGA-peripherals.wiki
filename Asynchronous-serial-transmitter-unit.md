@@ -83,6 +83,31 @@ The transmitter controller is a finite state machine with three states:
 
 # Using UART-tx in Verilog
 
+```verilog
+//-- Baudrate definitions
+`include "baudgen.vh"
+
+//-- Definition of wires to connect to the unit
+wire clk;
+wire rstn;
+wire start;
+wire ready;
+wire tx;
+wire [7:0] data;
+
+//-- UART_TX instantiation
+uart_tx #(.BAUDRATE(`B115200))
+  TX0 (
+    .clk(clk),
+    .rstn(rstn),
+    .data(data),
+    .start(start),
+    .ready(ready),
+    .tx(tx)
+  );
+```
+
+
 # Examples
 
 ## tx-char.v: Transmitting one character continuously
