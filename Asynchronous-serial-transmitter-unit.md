@@ -79,8 +79,18 @@ The transmitter controller is a finite state machine with three states:
 * **START**: The transmission is started. The shift register is loaded with the data to be send (plus the start bit). The baud generator is started. After one clock cycle it automatically moves to the next state
 * **TRANS**: Transmission state. The 10-bits serial packages is sent. When the bit counter is 11, it means that 10 bits have been already transmitted and the state changes to IDLE
 
+# Using UART-tx in Verilog
 
-# Examples of use
+# Examples
+
+## tx-char.v: Transmitting one character continuously
+## tx-str.v: Transmitting a string continuously
+
+# Author
+
+# License
+
+# Credits
 
 # More info
 * [Asynchronous Serial Transmitter and Receiver, on FPGA](http://www.esng.dibe.unige.it/deeds/LearningMaterials/LM/T050/050430_AsynchSerialTXRX_On_FPGA/Index.htm)
