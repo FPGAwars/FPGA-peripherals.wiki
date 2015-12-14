@@ -83,6 +83,8 @@ The transmitter controller is a finite state machine with three states:
 
 # Using UART-tx in Verilog
 
+This is a **generic code** for using the UART-tx in your designs in verilog. Of course, some details can change depending on the particular implementation (as for example the definitions of the wires)
+
 ```verilog
 //-- Baudrate definitions
 `include "baudgen.vh"
@@ -96,6 +98,8 @@ wire tx;
 wire [7:0] data;
 
 //-- UART_TX instantiation
+//-- Values for the BAUDRATE:
+//-- `B115200, `B57600, `B38400, `B19200, `B9600, `B4800, `B2400, `B1200, `B600, `B300
 uart_tx #(.BAUDRATE(`B115200))
   TX0 (
     .clk(clk),
@@ -107,10 +111,14 @@ uart_tx #(.BAUDRATE(`B115200))
   );
 ```
 
-
 # Examples
 
+Two examples in verilog of how to use the UART-tx unit are shown
+
 ## tx-char.v: Transmitting one character continuously
+
+
+
 ## tx-str.v: Transmitting a string continuously
 
 # Author
