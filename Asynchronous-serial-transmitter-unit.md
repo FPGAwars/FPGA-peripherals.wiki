@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-ports.png)
+
 # Introduction
 
 Asynchronous serial transmitter unit for the **Icestick board**
