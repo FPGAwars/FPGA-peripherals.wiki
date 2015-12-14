@@ -115,7 +115,7 @@ uart_tx #(.BAUDRATE(`B115200))
 
 Two examples in verilog on how to use the UART-tx unit are shown
 
-## tx-char.v: Transmitting one character continuously
+## txchar.v: Transmitting one character continuously
 
 This is a **hello world example**. The UART-tx unit is instantiated and configured at **115200 baudrate**. The character "A" is wired to the data port and the **signal start is set to 1**, so that it will **send the character "A" continuously**. The signal ready is NOT used (therefore it is not declared in the instantiation)
 
