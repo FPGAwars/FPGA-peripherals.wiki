@@ -150,8 +150,30 @@ For simulating, execute the command:
 
     $ make sim
 
+The **simulation in gtkwave** is shown:
 
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txchar-sim.png)
 
+In total 3 characters "A" are sent in simulation (there are 30 pulses in the clk_baud signal). The A character is 0x41 in hexadecimal and 01000001 in binary. The serial package is ten bits: the start bit (0) in the right and the stop bit (1) in the left. In binary it is: 1010000010
+It is transmitted in the reverse orden (first the less significant bit), so the bits that can be seen in the simulation are:  **0100000101**, repeated three times
+
+For  synthesizing the example, execute the following command:
+
+    $ make sint
+
+The resources used by the example are:
+
+| Resource | used
+|----------|-----------
+|PIOs      | 5 / 96
+|PLBs      | 12 / 160
+|BRAMs     | 0 / 16
+
+For uploading into the ICEstick execute:
+
+    $ make prog
+
+For testing, launch the **gtkterm** application (or any other serial terminal program) and **deactivate the DTR signal** by pressing F7 (or the _option control signals / toggle DTR_ from the menu bar). The Icestick starts to send the A character, filling the terminal completely.
 
 ## tx-str.v: Transmitting a string continuously
 
