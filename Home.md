@@ -1,4 +1,4 @@
-Welcome to the FPGA-peripherals wiki!
+Welcome to the OpenSource FPGA peripherals wiki!
 
 # FPGA Peripherals
 Collection of open-source peripherals in Verilog. All have been synthetized and tested on
