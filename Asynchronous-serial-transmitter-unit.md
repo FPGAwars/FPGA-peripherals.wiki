@@ -305,6 +305,27 @@ The simulation in gtkwave is shown:
 
 ![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txstr-sim.png)
 
+It can be seen that there are 8 pulses in the start signal (one per character sent). After the last character is sent (char_counter equal to 7) the fsm enters the last state (3) and finish
+
+For **synthesizing the example**, execute the following command:
+
+    $ make sint2
+
+The resources used by the example are:
+
+| Resource | used
+|----------|-----------
+|PIOs      | 7 / 96
+|PLBs      | 20 / 160
+|BRAMs     | 0 / 16
+
+For **uploading into the ICEstick** execute:
+
+    $ make prog2
+
+For testing, launch the **gtkterm** application (or any other serial terminal program) and **deactivate the DTR signal** by pressing F7 (or the _option control signals / toggle DTR_ from the menu bar). The Icestick will send the string "Hello!.."
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txstr-terminal.png)
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
