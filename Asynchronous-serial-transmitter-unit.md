@@ -327,6 +327,9 @@ For testing, launch the **gtkterm** application (or any other serial terminal pr
 
 ![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txstr-terminal.png)
 
+# Baudgen python script
+TODO
+
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 
