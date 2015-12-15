@@ -297,7 +297,14 @@ end
 endmodule
 ```
 
-TODO
+For simulating, execute the command:
+
+    $ make sim2
+
+The simulation in gtkwave is shown:
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txstr-sim.png)
+
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
