@@ -4,7 +4,7 @@
 
 # Introduction
 
-Asynchronous serial transmitter unit for the **Icestick board**
+Asynchronous serial transmitter unit for the **Icestick board**, synthetized with Opensource [Icestorm tools](http://www.clifford.at/icestorm/)
 
 # Features
 * **Baudrates**: 300, 600, 300, 600, 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
@@ -14,7 +14,7 @@ Asynchronous serial transmitter unit for the **Icestick board**
 * **Parity**: None
 * **Stop bits**: 1
 * **Description language**: Verilog
-* **Toolchain**: Opensource: Yosys, Arachne-pnr, Icestorm project
+* **Toolchain**: Opensource: [Yosys](https://github.com/cliffordwolf/yosys), [Arachne-pnr](https://github.com/cseed/arachne-pnr), [Icestorm project](http://www.clifford.at/icestorm/)
 
 # Serial packages
 
