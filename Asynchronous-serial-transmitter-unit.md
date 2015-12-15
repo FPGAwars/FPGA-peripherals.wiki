@@ -328,7 +328,44 @@ For testing, launch the **gtkterm** application (or any other serial terminal pr
 ![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txstr-terminal.png)
 
 # Baudgen python script
-TODO
+
+The file **baudgen.vh** which contains the divisors for generating the standad baudrates, has been created using the **baudgen.py** python 3 script. Edit this file and change the clock frequency to adapt it to your own system clock
+
+This is how it is used:
+
+```
+$ python3 baudgen.py > test.vh
+
+$ cat test.vh
+`define B115200 104
+`define B57600 208
+`define B38400 312
+`define B19200 625
+`define B9600 1250
+`define B4800 2500
+`define B2400 5000
+`define B1200 10000
+`define B600 20000
+`define B300 40000
+```
+
+The python script is:
+
+``` python
+def divisor(baudrate):
+    """Calculate the divisor for generating a given baudrate"""
+    CLOCK_HZ = 12000000     #--- Change it to fit your board system clock frequency
+    return round(CLOCK_HZ / baudrate)
+
+if __name__ == "__main__":
+
+    # -- List with the standard baudrates
+    baudrates = [115200, 57600, 38400, 19200, 9600, 4800, 2400, 1200, 600, 300]
+
+    # -- Calcultate their divisors when using a frequency of CLOCK_HZ
+    for baudrate in baudrates:
+        print("`define B{} {}".format(baudrate, divisor(baudrate)))
+```
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
