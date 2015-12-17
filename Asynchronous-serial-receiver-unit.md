@@ -74,4 +74,5 @@ The receiver controller is a finite state machine with four states:
 
 ![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-fsm-diagram.png)
 
-* D
+* **IDLE**: The unit is waiting for the start bit of the character. When it is received, it is changed to the RCV state. The bit counter is set to 0 (clear signal is 1)
+* **RCV**: The baud generator is enabled and the bits are stored into the shift register. When a serial package (10 bits) is received, the state is changed to LOAD
