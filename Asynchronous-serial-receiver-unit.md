@@ -78,3 +78,9 @@ The receiver controller is a finite state machine with four states:
 * **RCV**: The baud generator is enabled and the bits are stored into the shift register. When a serial package (10 bits) is received, the state is changed to LOAD
 * **LOAD**: Store the received data. The load control signal is activated (1)
 * **DAV**: (Data available). A new data is available for reading. The signal rcv is set to 1 during one clock cycle
+
+# Using UART-rx in Verilog
+
+This is a **generic code** for using the UART-rx in your designs in verilog. Of course, some details can change depending on the particular implementation (as for example the definitions of the wires)
+
+
