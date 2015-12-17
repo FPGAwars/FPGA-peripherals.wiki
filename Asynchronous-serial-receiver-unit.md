@@ -43,4 +43,12 @@ The receiver unit has **3 inputs** and **2 outputs**:
     * **data**:  8-bit data to transmit
     * **rcv**: Character received. When a new character is received, a pulse of duration 1 clock cycle is emitted, so that it can be used for capturing the data. 
 
+## Chronogram
 
+The step for receiving a character are the following:
+
+1. Wait until the **rcv** signal is **1**. It will remains 1 only during 1 system clock cycle
+2. Capture the character (8 bits) from the **data** output
+3. Repeat the process
+
+![]()
