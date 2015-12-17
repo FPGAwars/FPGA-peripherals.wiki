@@ -59,3 +59,12 @@ The implementation of the receiver is shown in the given block diagram:
 
 ![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-block-diagram.png)
 
+It consist of the following parts:
+
+* **Data register** (8 bits): For storing the received character. It is captured when the load signal is active (1)
+* **Shift register** (10 bits): For storing the serial bits received. Every bit is captured when the clk_baud signal is 1. This signal determines the exact time for sampling the incoming bits
+* **Baud generator**: It generates a pulse of 1 cycle periodically, according to the baud rate configured
+* **Bit counter**: It counts the bits that have already been received. It is reset to 0 when the clear signal is set to 1
+* **Controller**: The finite state machine that generates the clear, load and bauden control signals for controlling the transmitter
+* **D flip-flops**: For registering the rx input signal and get it synchronized
+
