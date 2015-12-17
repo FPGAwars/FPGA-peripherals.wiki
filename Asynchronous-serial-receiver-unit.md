@@ -68,3 +68,5 @@ It consist of the following parts:
 * **Controller**: The finite state machine that generates the clear, load and bauden control signals for controlling the transmitter
 * **D flip-flops**: For registering the rx input signal and get it synchronized
 
+# Controller
+
