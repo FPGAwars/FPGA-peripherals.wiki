@@ -14,3 +14,33 @@ Asynchronous serial receiver unit for the **Icestick board**, synthetized with O
 * **Stop bits**: 1
 * **Description language**: Verilog
 * **Toolchain**: Opensource: [Yosys](https://github.com/cliffordwolf/yosys), [Arachne-pnr](https://github.com/cseed/arachne-pnr), [Icestorm project](http://www.clifford.at/icestorm/)
+
+# Serial packages
+
+Serial packages consist of three parts: the start bit, the 8-bit data and the stop bit
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/serial-package-1.png)
+
+Example of the serial package for the K character (ASCII 0x4B: Binary: 01001011)
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/serial-package-2.png)
+
+# UART-RX details
+
+The serial receiver is encapsulated in the **uart-rx entity**
+
+## Ports
+The receiver unit has **3 inputs** and **2 outputs**:
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-ports.png)
+
+* **Inputs**:
+    * **clk**: System clock (12MHz in the ICEstick board)
+    * **rstn**: Active low. When rstn is 0, the serial unit is reset (synchronous reset)
+    * **rx**: Serial input. The serial packages are received from this input
+
+* **Outputs**:
+    * **data**:  8-bit data to transmit
+    * **rcv**: Character received. When a new character is received, a pulse of duration 1 clock cycle is emitted, so that it can be used for capturing the data. 
+
+
