@@ -57,3 +57,5 @@ The step for receiving a character are the following:
 
 The implementation of the receiver is shown in the given block diagram:
 
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-block-diagram.png)
+
