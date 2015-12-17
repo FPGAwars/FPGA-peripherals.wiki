@@ -83,4 +83,6 @@ The receiver controller is a finite state machine with four states:
 
 This is a **generic code** for using the UART-rx in your designs in verilog. Of course, some details can change depending on the particular implementation (as for example the definitions of the wires)
 
-
+```verilog
+TODO
+```
