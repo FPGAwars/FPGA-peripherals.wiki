@@ -51,4 +51,4 @@ The step for receiving a character are the following:
 2. Capture the character (8 bits) from the **data** output
 3. Repeat the process
 
-![]()
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-cronogram.png)
