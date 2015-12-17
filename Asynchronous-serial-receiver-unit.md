@@ -86,3 +86,4 @@ This is a **generic code** for using the UART-rx in your designs in verilog. Of 
 ```verilog
 TODO
 ```
+# Examples
