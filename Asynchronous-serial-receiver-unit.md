@@ -70,3 +70,8 @@ It consist of the following parts:
 
 # Controller
 
+The receiver controller is a finite state machine with four states:
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-fsm-diagram.png)
+
+* D
