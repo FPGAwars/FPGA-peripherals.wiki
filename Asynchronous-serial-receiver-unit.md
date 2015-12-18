@@ -168,7 +168,25 @@ The **simulation in gtkwave** is shown:
 
 ![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/rxleds-sim.png)
 
-The testbench sends two character: 0x55 and 0x4B, that are received by the unit. They can be seen in the data register. Also, the 4 less significant bits are shown in the leds. It can also be seen that the clk_baud pulses are generated in the middle of the received bits
+The testbench sends two character: 0x55 and 0x4B, that are received by the unit. They can be seen in the **data register**. Also, the 4 less significant bits are shown in the leds. It can also be seen that the **clk_baud** pulses are generated in the middle of the received bits
 
+For synthesizing the example, execute the following command:
 
+    $ make sint
+
+The resources used by the example are:
+
+| Resource | used
+|----------|-----------
+|PIOs      | 6 / 96
+|PLBs      | 21 / 160
+|BRAMs     | 0 / 16
+
+for **uploading into the ICEstick** execute:
+
+    $ make prog
+
+Launch the **gtkterm** application (or any other serial terminal program). **Configure the baudrate to 115200**. Type any character. You will see their 4 less significant bits in the red leds
+
+## echo.v: Echoing the received characters
 
