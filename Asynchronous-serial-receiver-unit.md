@@ -168,4 +168,7 @@ The **simulation in gtkwave** is shown:
 
 ![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/rxleds-sim.png)
 
+The testbench sends two character: 0x55 and 0x4B, that are received by the unit. They can be seen in the data register. Also, the 4 less significant bits are shown in the leds. It can also be seen that the clk_baud pulses are generated in the middle of the received bits
+
+
 
