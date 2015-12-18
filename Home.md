@@ -5,9 +5,10 @@ Collection of open-source peripherals in Verilog. All have been synthetized and 
 an **Icestick FPGA board**, using the open-source toolchain from the
 [Icestorm project](http://www.clifford.at/icestorm/)
 
-| Peripheral   
+| Peripherals   
 |------------
 | [Asynchronous serial transmitter unit](https://github.com/Obijuan/FPGA-peripherals/wiki/Asynchronous-serial-transmitter-unit) | 
+| [Asynchronous serial receiver unit](https://github.com/Obijuan/FPGA-peripherals/wiki/Asynchronous-serial-receiver-unit)
 
 # Repository
 
