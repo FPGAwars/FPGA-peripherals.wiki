@@ -259,7 +259,52 @@ endmodule
 ```
 For simulating, execute the command:
 
-    $ make sim
+    $ make sim2
 
 The **simulation in gtkwave** is shown:
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/echo-sim.png)
+
+The character received in serial by the rx line is transmit through tx and displayed in the leds
+
+For **synthesizing the example**, execute the following command:
+
+    $ make sint2
+
+The resources used by the example are:
+
+| Resource | used
+|----------|-----------
+|PIOs      | 10 / 96
+|PLBs      | 46 / 160
+|BRAMs     | 0 / 16
+
+For uploading into the ICEstick, execute:
+
+    $ make prog2
+
+For testing, launch the **gtkterm** application (or any other serial terminal program). All the keys typed will be sent to the icestick and received back in the terminal
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/echo-terminal.png)
+
+# Author
+[Juan González Gómez](http://obijuan.github.io/) (Obijuan)
+
+# License
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
+
+# Credits
+* Clifford Wolf, Mathias Lasser. [Project IceStorm](http://www.clifford.at/icestorm/) Thanks!
+* Although this receiver has been written from the scratch, it has been inspired by the one developed in the [swapforth proyect](https://github.com/jamesbowman/swapforth) by **James Bowman**. Thanks!
+
+# More info
+* [Asynchronous Serial Transmitter and Receiver, on FPGA](http://www.esng.dibe.unige.it/deeds/LearningMaterials/LM/T050/050430_AsynchSerialTXRX_On_FPGA/Index.htm)
+* [Open Source Documented Verilog UART](https://github.com/cyrozap/osdvu)
+* [Project IceStorm](http://www.clifford.at/icestorm/)
+* [Swapforth proyect](https://github.com/jamesbowman/swapforth)
+* [Tutorial. Capítulo 25: Unidad de recepción serie asíncrona](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-25%3A-Unidad-de-recepci%C3%B3n-serie-as%C3%ADncrona) (In spanish)
+
+
+
+
 
