@@ -160,4 +160,12 @@ always @(posedge clk)
 
 endmodule
 ```
+for simulating, execute the command:
+
+    $ make sim
+
+The **simulation in gtkwave** is shown:
+
+![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/rxleds-sim.png)
+
 
