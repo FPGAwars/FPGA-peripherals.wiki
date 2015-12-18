@@ -84,6 +84,30 @@ The receiver controller is a finite state machine with four states:
 This is a **generic code** for using the UART-rx in your designs in verilog. Of course, some details can change depending on the particular implementation (as for example the definitions of the wires)
 
 ```verilog
-TODO
+//-- Baudrate definitions
+`include "baudgen.vh"
+
+//-- Definitions of wires to connecto to the unit
+wire clk;
+wire rstn;
+wire rcv;
+wire [7:0] data;
+wire rx;
+
+//-- Receiver unit instantiation
+//-- Values for BAUDRATE
+//-- `B115200, `B57600, `B38400, `B19200, `B9600, `B4800, `B2400, 
+//-- `B1200, `B600, `B300
+uart_rx #(.BAUDRATE(`B115200))
+  RX0 (.clk(clk),      
+       .rstn(rstn),    
+       .rx(rx),       
+       .rcv(rcv),     
+       .data(data)
+      );
 ```
 # Examples
+Two examples in verilog on how to use the UART-rx unit are shown
+
+## rxleds.v: Showing the received chars on the leds
+
