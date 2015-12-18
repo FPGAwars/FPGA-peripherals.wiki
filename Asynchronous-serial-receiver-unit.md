@@ -6,7 +6,7 @@
 Asynchronous serial receiver unit for the **Icestick board**, synthetized with Opensource [Icestorm tools](http://www.clifford.at/icestorm/)
 
 # Features
-* **Baudrates**: 300, 600, 300, 600, 1200, 4800, 9600, 19200, 38400, 115200
+* **Baudrates**: 300, 600, 600, 1200, 2400, 4800, 9600, 19200, 38400, 57600, 115200
 * **Clock frequency**: 12Mhz
 * **Start bits**: 1
 * **Data bits**: 8
