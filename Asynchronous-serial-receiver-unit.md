@@ -111,3 +111,5 @@ Two examples in verilog on how to use the UART-rx unit are shown
 
 ## rxleds.v: Showing the received chars on the leds
 
+The four less significant bits of the received data are shown in the icestick red leds
+
