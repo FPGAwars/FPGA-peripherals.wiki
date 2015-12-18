@@ -189,7 +189,7 @@ for **uploading into the ICEstick** execute:
 Launch the **gtkterm** application (or any other serial terminal program). **Configure the baudrate to 115200**. Type any character. You will see their 4 less significant bits in the red leds
 
 ## echo.v: Echoing the received characters
-This is the classic example of echo: Al the characters received are sent back and can be seen on the terminal
+This is the **classic example of echo**: Al the characters received are sent back and can be seen on the terminal
 
 ```verilog
 //----------------------------------------------------------------------------
@@ -257,3 +257,9 @@ uart_tx #(.BAUDRATE(BAUDRATE))
 
 endmodule
 ```
+For simulating, execute the command:
+
+    $ make sim
+
+The **simulation in gtkwave** is shown:
+
