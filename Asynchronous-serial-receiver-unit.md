@@ -1,6 +1,6 @@
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-ports.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-ports.png)
 
-[Access to the repo](https://github.com/Obijuan/FPGA-peripherals/tree/master/uart-rx)
+[Access to the repo](https://github.com/FPGAwars/FPGA-peripherals/tree/master/uart-rx)
 
 # Introduction
 Asynchronous serial receiver unit for the **Icestick board**, synthetized with Opensource [Icestorm tools](http://www.clifford.at/icestorm/)
@@ -19,11 +19,11 @@ Asynchronous serial receiver unit for the **Icestick board**, synthetized with O
 
 Serial packages consist of three parts: the start bit, the 8-bit data and the stop bit
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/serial-package-1.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/serial-package-1.png)
 
 Example of the serial package for the K character (ASCII 0x4B: Binary: 01001011)
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/serial-package-2.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/serial-package-2.png)
 
 # UART-RX details
 
@@ -32,7 +32,7 @@ The serial receiver is encapsulated in the **uart-rx entity**
 ## Ports
 The receiver unit has **3 inputs** and **2 outputs**:
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-ports.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-ports.png)
 
 * **Inputs**:
     * **clk**: System clock (12MHz in the ICEstick board)
@@ -51,13 +51,13 @@ The step for receiving a character are the following:
 2. Capture the character (8 bits) from the **data** output
 3. Repeat the process
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-cronogram.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-cronogram.png)
 
 # Block diagram
 
 The implementation of the receiver is shown in the given block diagram:
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-block-diagram.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-block-diagram.png)
 
 It consist of the following parts:
 
@@ -72,7 +72,7 @@ It consist of the following parts:
 
 The receiver controller is a finite state machine with four states:
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-fsm-diagram.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-rx/images/uart-rx-fsm-diagram.png)
 
 * **IDLE**: The unit is waiting for the start bit of the character. When it is received, it is changed to the RCV state. The bit counter is set to 0 (clear signal is 1)
 * **RCV**: The baud generator is enabled and the bits are stored into the shift register. When a serial package (10 bits) is received, the state is changed to LOAD
@@ -166,7 +166,7 @@ for simulating, execute the command:
 
 The **simulation in gtkwave** is shown:
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/rxleds-sim.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-rx/images/rxleds-sim.png)
 
 The testbench sends two character: 0x55 and 0x4B, that are received by the unit. They can be seen in the **data register**. Also, the 4 less significant bits are shown in the leds. It can also be seen that the **clk_baud** pulses are generated in the middle of the received bits
 
@@ -263,7 +263,7 @@ For simulating, execute the command:
 
 The **simulation in gtkwave** is shown:
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/echo-sim.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-rx/images/echo-sim.png)
 
 The character received in serial by the rx line is transmit through tx and displayed in the leds
 
@@ -285,13 +285,13 @@ For uploading into the ICEstick, execute:
 
 For testing, launch the **gtkterm** application (or any other serial terminal program). All the keys typed will be sent to the icestick and received back in the terminal
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-rx/images/echo-terminal.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-rx/images/echo-terminal.png)
 
 # Author
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 
 # License
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
 
 # Credits
 * Clifford Wolf, Mathias Lasser. [Project IceStorm](http://www.clifford.at/icestorm/) Thanks!
