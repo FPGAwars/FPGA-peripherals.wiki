@@ -14,10 +14,16 @@ an **Icestick FPGA board**, using the open-source toolchain from the
 
 All the peripherals are located in [this github repo](https://github.com/FPGAwars/FPGA-peripherals)
 
-# License
+# Author
 
-![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
+* Juan González-Gómez (Obijuan)
+
+# License
 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
+# Credits
 
+BQ sponsored this project from 2015-07-01 to 2016-04-14. Thanks!
+
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
