@@ -24,6 +24,6 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 
 # Credits
 
-BQ sponsored this project from 2015-07-01 to 2016-04-14. Thanks!
+* BQ sponsored this project from 2015-07-01 to 2016-04-14. Thanks!
 
 ![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
