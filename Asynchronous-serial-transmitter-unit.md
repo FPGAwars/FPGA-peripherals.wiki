@@ -1,6 +1,6 @@
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-ports.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-ports.png)
 
-[Access to the repo](https://github.com/Obijuan/FPGA-peripherals/tree/master/uart-tx)
+[Access to the repo](https://github.com/FPGAwars/FPGA-peripherals/tree/master/uart-tx)
 
 # Introduction
 
@@ -20,11 +20,11 @@ Asynchronous serial transmitter unit for the **Icestick board**, synthetized wit
 
 Serial packages consist of three parts: the start bit, the 8-bit data and the stop bit
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/serial-package-1.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/serial-package-1.png)
 
 Example of the serial transmission of the K character (ASCII 0x4B: Binary: 01001011)
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/serial-package-2.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/serial-package-2.png)
 
 # UART-TX details
 
@@ -34,7 +34,7 @@ The serial transmitter is encapsulated in the **uart-tx entity**
 
 The transmitter unit has **4 inputs** and **2 outputs**:
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-ports.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-ports.png)
 
 * **Inputs**:
     * **clk**: System clock (12MHz in the ICEstick board)
@@ -56,13 +56,13 @@ The step for transmitting a character are the following:
 
 After that, the unit clears the ready signal and start transmitting the character
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-cronogram.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-cronogram.png)
 
 ## Block diagram
 
 The implementation of the transmitter is shown in the given block diagram
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-block-diagram.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-block-diagram.png)
 
 It consist of the **following parts**:
 
@@ -77,7 +77,7 @@ It consist of the **following parts**:
 
 The transmitter controller is a finite state machine with three states:
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-fsm-diagram.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/uart-tx-fsm-diagram.png)
 
 * **IDLE**: There is no transmission. The unit is not being used. The ready signal is 1. When the start signal is set to 1, it changes to the START state
 * **START**: The transmission is started. The shift register is loaded with the data to be send (plus the start bit). The baud generator is started. After one clock cycle it automatically moves to the next state
@@ -154,7 +154,7 @@ For simulating, execute the command:
 
 The **simulation in gtkwave** is shown:
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txchar-sim.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/txchar-sim.png)
 
 In total 3 characters "A" are sent in simulation (there are 30 pulses in the clk_baud signal). The A character is 0x41 in hexadecimal and 01000001 in binary. The serial package is ten bits: the start bit (0) in the right and the stop bit (1) in the left. In binary it is: 1010000010
 It is transmitted in the reverse orden (first the less significant bit), so the bits that can be seen in the simulation are:  **0100000101**, repeated three times
@@ -177,7 +177,7 @@ For **uploading into the ICEstick** execute:
 
 For testing, launch the **gtkterm** application (or any other serial terminal program) and **deactivate the DTR signal** by pressing F7 (or the _option control signals / toggle DTR_ from the menu bar). The Icestick starts to send the A character, filling the terminal completely.
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txchar-terminal.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/txchar-terminal.png)
 
 
 ## tx-str.v: Transmitting a string
@@ -303,7 +303,7 @@ For simulating, execute the command:
 
 The simulation in gtkwave is shown:
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txstr-sim.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/txstr-sim.png)
 
 It can be seen that there are 8 pulses in the start signal (one per character sent). After the last character is sent (char_counter equal to 7) the fsm enters the last state (3) and finish
 
@@ -325,7 +325,7 @@ For **uploading into the ICEstick** execute:
 
 For testing, launch the **gtkterm** application (or any other serial terminal program) and **deactivate the DTR signal** by pressing F7 (or the _option control signals / toggle DTR_ from the menu bar). The Icestick will send the string "Hello!.."
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/uart-tx/images/txstr-terminal.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/uart-tx/images/txstr-terminal.png)
 
 # Baudgen python script
 
@@ -371,7 +371,7 @@ if __name__ == "__main__":
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 
 # License
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
 
 # Credits
 * Clifford Wolf, Mathias Lasser. [Project IceStorm](http://www.clifford.at/icestorm/) Thanks!
