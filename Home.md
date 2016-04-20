@@ -7,16 +7,16 @@ an **Icestick FPGA board**, using the open-source toolchain from the
 
 | Peripherals   
 |------------
-| [Asynchronous serial transmitter unit](https://github.com/Obijuan/FPGA-peripherals/wiki/Asynchronous-serial-transmitter-unit) | 
-| [Asynchronous serial receiver unit](https://github.com/Obijuan/FPGA-peripherals/wiki/Asynchronous-serial-receiver-unit)
+| [Asynchronous serial transmitter unit](https://github.com/FPGAwars/FPGA-peripherals/wiki/Asynchronous-serial-transmitter-unit) | 
+| [Asynchronous serial receiver unit](https://github.com/FPGAwars/FPGA-peripherals/wiki/Asynchronous-serial-receiver-unit)
 
 # Repository
 
-All the peripherals are located in [this github repo](https://github.com/Obijuan/FPGA-peripherals)
+All the peripherals are located in [this github repo](https://github.com/FPGAwars/FPGA-peripherals)
 
 # License
 
-![](https://github.com/Obijuan/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
 
 Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
