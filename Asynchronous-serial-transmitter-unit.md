@@ -371,11 +371,14 @@ if __name__ == "__main__":
 [Juan González Gómez](http://obijuan.github.io/) (Obijuan)
 
 # License
-![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
+Licensed under a GPL v3 (code) and a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/) (figures and images)
 
 # Credits
 * Clifford Wolf, Mathias Lasser. [Project IceStorm](http://www.clifford.at/icestorm/) Thanks!
 * Although this transmitter has been written from the scratch, it has been inspired by the one developed in the [swapforth proyect](https://github.com/jamesbowman/swapforth) by **James Bowman**. Thanks!
+* BQ sponsored this project from 2015-07-01 to 2016-04-14. Thanks!
+
+![](https://github.com/FPGAwars/FPGA-peripherals/raw/master/images/bq-logo-cc-sa-small-150px.png)
 
 # More info
 * [Asynchronous Serial Transmitter and Receiver, on FPGA](http://www.esng.dibe.unige.it/deeds/LearningMaterials/LM/T050/050430_AsynchSerialTXRX_On_FPGA/Index.htm)
